@@ -7,26 +7,26 @@
  * be read aloud and are not from the school, so edit them freely.
  */
 (typeof window !== 'undefined' ? window : globalThis).LBM_CONTENT = {
-  week: 'Long and short oo sounds with -ing and -ed endings; A New Life for Mei immigration vocabulary (Unit 3 Lesson 1)',
+  week: 'Long o and ow sounds with comparatives and superlatives; 1920s Harlem vocabulary',
   spelling: [
-    'took', 'shook', 'broom', 'stood', 'landing',
-    'named', 'hoping', 'stripped', 'scoop', 'amazing',
-    'brook', 'pool', 'bored', 'tried', 'timing',
+    'shower', 'blown', 'couch', 'faster', 'thinnest',
+    'earlier', 'noun', 'mouse', 'older', 'lightest',
+    'clown', 'slower', 'glow', 'know', 'crowd',
     // Challenge words
-    'staring', 'admitted', 'woodwork',
+    'happier', 'fountain', 'growling',
   ].join('\n'),
   vocab: [
-    'accommodate (verb): to do a favor or service for | The hotel will accommodate our family by adding an extra bed to the room.',
-    'alley (noun): a narrow street or passageway | The cat slipped down the dark alley behind the shops.',
-    'apprehensive (adjective): fearful about what may happen | She felt apprehensive about her first day at the new school.',
-    'bellowed (verb): cried out in a loud, deep voice | The coach bellowed across the field for the team to come in.',
-    'fate (noun): unavoidable lot or fortune | The sailors could not change their fate once the storm hit.',
-    'hitch (noun): an unexpected delay or obstacle | The trip went well, with only one small hitch when the bus was late.',
-    'link (verb): to join, unite, or connect | The new bridge will link the two towns.',
-    'proper (adjective): suitable, appropriate, or correct for a given purpose | You need the proper shoes to play on the wrestling mat.',
-    'rush (noun): the act of making a sudden, swift movement | There was a rush for the door when the bell rang.',
-    'strike (verb): to find suddenly or unexpectedly | The miners hoped to strike gold in the old mountain.',
-    'temperamental (adjective): showing moodiness, sensitivity, or irritability | The temperamental old car would start one day and refuse the next.',
-    'tie (noun): part of a structure that holds together other parts | A wooden tie holds the two railroad tracks in place.',
+    'adventure (noun): a thrilling or unusual experience or activity | Our trip through the dark cave turned into a real adventure.',
+    'cast (noun): the actors in a play or movie | The whole cast came out to take a bow after the play.',
+    'dialect (noun): language that is spoken in a particular area | People in that mountain town speak their own dialect.',
+    'discrimination (noun): unfair difference in treatment | The new law was written to stop discrimination against workers.',
+    'fame (noun): a widespread reputation, especially for great achievement | The young singer found fame after his first big song.',
+    'international (adjective): relating to two or more countries | The airport has international flights to places all over the world.',
+    'launch (verb): to start something with enthusiasm | The school will launch its new reading club with a big party.',
+    'lavish (adjective): given in great amounts, or more than necessary | The king threw a lavish feast with far more food than anyone could eat.',
+    "pride (noun): a sense of one's personal worth or dignity | She looked at her finished painting with pride.",
+    'prosperous (adjective): having success, wealth, or good fortune | The busy port helped the town become prosperous.',
+    'symbolized (verb): served as a symbol for, or represented by something else | The white dove in the painting symbolized peace.',
+    'timeless (adjective): unaffected by the passage of time | Grandma says that old song is timeless because people still love it.',
   ].join('\n'),
 };

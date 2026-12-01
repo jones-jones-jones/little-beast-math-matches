@@ -90,6 +90,12 @@
     hue: ['heu', 'huwe', 'hui', 'hueu'], ring: ['rign', 'rin', 'rhing', 'ringe'], value: ['valu', 'valew', 'vallue', 'valyu'],
     change: ['chaneg', 'chainge', 'chang', 'chanje'], spew: ['spue', 'spewe', 'spyew', 'spiew'], rescue: ['rescu', 'reskue', 'rescew', 'rescoo'],
     park: ['parck', 'parke', 'pahrk', 'paark'], rocks: ['rox', 'rocs', 'rockes', 'rokcs'], light: ['ligt', 'liht', 'lighte', 'lihgt'],
+    shower: ['showr', 'shouer', 'showar', 'showwer'], blown: ['blone', 'bloan', 'blowne', 'bloun'], couch: ['cowch', 'coutch', 'cuoch', 'cowtch'],
+    faster: ['fastar', 'fastir', 'fasster', 'fastur'], thinnest: ['thinest', 'thinnist', 'thinnast', 'thinnesst'], earlier: ['earlyer', 'erlier', 'earlear', 'earleir'],
+    noun: ['nown', 'noune', 'nouwn', 'nuon'], mouse: ['mouce', 'mowse', 'mous', 'mouze'], older: ['oldar', 'olderr', 'oldir', 'oledr'],
+    lightest: ['litest', 'lightist', 'ligthest', 'lightast'], clown: ['cloun', 'clowne', 'klown', 'clowwn'], slower: ['slowwer', 'slowr', 'sloer', 'slowar'],
+    glow: ['gloe', 'glou', 'gloww', 'gloh'], know: ['knoe', 'knowe', 'knou', 'knoh'], crowd: ['croud', 'crowde', 'krowd', 'crawd'],
+    happier: ['happyer', 'hapier', 'happear', 'happiar'], fountain: ['fountin', 'fowntain', 'fountan', 'fountian'], growling: ['grouling', 'growlling', 'growleng', 'growlin'],
     pitcher: ['pitchur', 'picher', 'pitchar', 'pitcer'], nephew: ['nefew', 'nephue', 'nephiew', 'nepheu'], continue: ['continu', 'contenue', 'continew', 'kontinue'],
   };
 

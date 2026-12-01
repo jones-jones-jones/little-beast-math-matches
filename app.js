@@ -649,7 +649,7 @@
         const clipKey = Object.keys(window.LBM_AUDIO || {})[0]; if (clipKey) playClip(clipKey);
         const vs = s ? s.getVoices() : [], picked = s ? pickVoice(vs, /(Samantha|Alex|Karen|Nicky|Aaron)/i, /^en[-_]US/i) || pickVoice(vs, /./, /^en/i) : null;
         const nLocal = vs.filter((x) => x.localService !== false).length;
-        const show = () => { box.textContent = `Sound test v11\nsound: ${state.sound} | voice: ${state.voice} | engine: ${ac ? ac.state : 'none'} | session: ${navigator.audioSession ? navigator.audioSession.type : 'n/a'}\nvoices: ${vs.length} (installed: ${nLocal}) | app voice: ${picked ? picked.name + ' [' + picked.lang + ']' : 'system default'}\nclips loaded: ${Object.keys(window.LBM_AUDIO || {}).length} | clip: ${clipStatus}\nclips loaded: ${Object.keys(window.LBM_AUDIO || {}).length} | clip: ${clipStatus}\nevents: ${ev.join(', ') || 'none yet'}\n(tap 🧪 again to close)`; };
+        const show = () => { box.textContent = `Sound test v12\nsound: ${state.sound} | voice: ${state.voice} | engine: ${ac ? ac.state : 'none'} | session: ${navigator.audioSession ? navigator.audioSession.type : 'n/a'}\nvoices: ${vs.length} (installed: ${nLocal}) | app voice: ${picked ? picked.name + ' [' + picked.lang + ']' : 'system default'}\nclips loaded: ${Object.keys(window.LBM_AUDIO || {}).length} | clip: ${clipStatus}\nclips loaded: ${Object.keys(window.LBM_AUDIO || {}).length} | clip: ${clipStatus}\nevents: ${ev.join(', ') || 'none yet'}\n(tap 🧪 again to close)`; };
         if (s) {
           try {
             s.cancel(); let t0 = 0;
