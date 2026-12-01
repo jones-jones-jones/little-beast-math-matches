@@ -16,14 +16,15 @@ Home has the combined **Tournament Trail** (mixes math, spelling, and vocabulary
 **Spelling** gets harder as he goes: missing letters, then hear the word and pick the spelling, then hear it and type it.
 In a tournament the stage follows the round (early rounds easy, the final hardest); in the Spelling room and practice match it follows the period.
 **Vocabulary** is multiple choice (meaning, find the word, fill in the sentence) with a "hear it in a sentence" button.
-Words he misses come back more often. Spelling audio uses the iPad's built-in voice.
+Words he misses come back more often. The default lists are read aloud from recorded clips (`assets/audio`); words typed in on the iPad use its built-in voice.
 
 ## Every week
 Tap **This week's words** on the home screen, type or paste the new spelling list and vocabulary (`word (verb): meaning | sample sentence`), Save.
 It is stored on that iPad. To change the defaults that ship with the app, edit `content.js` (the sample sentences in it were written for reading aloud, not from the school).
+After changing `content.js`, run `python3 tools/make_audio.py --voice <voice.onnx>` to record the new clips, and bump `VERSION` in `sw.js`.
 
 ## Offline (car trips, no signal)
-Open the live site once on Wi-Fi, then Share > Add to Home Screen and launch it from that icon. It caches itself and runs with no connection; progress stays on the iPad. Spelling audio uses the iPad's built-in voice, so it works offline too. Updates arrive the next time it is opened with a connection.
+Open the live site once on Wi-Fi, then Share > Add to Home Screen and launch it from that icon. It caches itself and runs with no connection; progress stays on the iPad. The recorded word clips are cached too, so they play offline. Updates arrive the next time it is opened with a connection.
 
 ## Run it
     cd little-beast-math-matches

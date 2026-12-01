@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Make recorded clips for the words the app reads aloud (the iPad's own voice is silent on some devices).
+"""Make recorded clips for the spelling words and vocabulary lines the app reads aloud (the iPad's own voice is silent on some devices).
 
 Run after changing the weekly words in content.js:
     python3 tools/make_audio.py --voice /path/to/en_US-lessac-medium.onnx
@@ -17,10 +17,11 @@ def slug(text):
     return base + '-' + hashlib.md5(text.encode()).hexdigest()[:6]
 
 def texts():
-    js = "global.window=global;require('./content.js');process.stdout.write(JSON.stringify(window.LBM_CONTENT))"
-    c = json.loads(subprocess.check_output(['node', '-e', js], cwd=ROOT))
-    spelling = [w.strip() for w in re.split(r'[\n,]+', c.get('spelling', '')) if w.strip()]
-    return spelling
+    # words.js decides what gets read aloud, so the clip names always match what the app asks for
+    js = ("global.window=global;require('./content.js');require('./words.js');const L=require('./problems.js');"
+          "const c=window.LBM_CONTENT;process.stdout.write(JSON.stringify(L.spokenTexts("
+          "L.parseSpelling(c.spelling).items,L.parseVocab(c.vocab).items)))")
+    return json.loads(subprocess.check_output(['node', '-e', js], cwd=ROOT))
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--voice', required=True); a = ap.parse_args()

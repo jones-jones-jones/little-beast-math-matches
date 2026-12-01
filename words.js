@@ -203,6 +203,11 @@
 
   // ------------------------------------------------------------------ VOCABULARY (multiple choice)
   const hearFor = (e) => (e.s ? { hear: `${e.w}. ${e.s}`, hearLabel: 'Hear it in a sentence' } : { hear: e.w, hearLabel: 'Hear the word' });
+  const hearMeaning = (e) => `Which word means: ${e.d}?`;
+  const hearBlank = (e) => e.blank.replace(/_+/g, 'blank');
+  // Every line the app can read aloud for these lists; tools/make_audio.py records a clip for each.
+  const spokenTexts = (spelling, vocab) => Array.from(new Set(spelling.map((e) => e.w).concat(
+    ...vocab.map((e) => [hearFor(e).hear, hearMeaning(e)].concat(e.blank ? [hearBlank(e)] : [])))));
   const posTag = (e) => (e.pos ? ` <span class="pos">(${esc(e.pos)})</span>` : '');
   const sample = (list, skip, n) => shuffle(list.filter((x) => x.w !== skip)).slice(0, n);
 
@@ -225,7 +230,7 @@
       steps: [choiceStep('Pick the word.', e.w, vo().filter((x) => x.w !== e.w).map((x) => x.w), 4)],
       tip: 'Read the meaning again, then try each word in your head.',
       explain: `<b>${esc(e.w)}</b> means ${esc(e.d)}.`, reviewPrompt: `Which word means "${e.d}"?`,
-      hear: `Which word means: ${e.d}?`, hearLabel: 'Hear the meaning',
+      hear: hearMeaning(e), hearLabel: 'Hear the meaning',
     });
   }
 
@@ -237,7 +242,7 @@
       steps: [choiceStep('Which word fits?', e.w, vo().filter((x) => x.w !== e.w).map((x) => x.w), 4)],
       tip: 'Read the sentence with each word in the blank. Which one makes sense?',
       explain: `<b>${esc(e.w)}</b> means ${esc(e.d)}. ${esc(e.s)}`, reviewPrompt: `Which word fits: ${e.blank}`,
-      hear: e.blank.replace(/_+/g, 'blank'), hearLabel: 'Hear the sentence',
+      hear: hearBlank(e), hearLabel: 'Hear the sentence',
     });
   }
 
@@ -255,5 +260,5 @@
     vocab_blank: { name: 'Fill in the sentence', cat: 'vocab', gen: vocabBlank, w: 0.7, avail: () => haveVo() && vo().some((e) => e.blank) },
   });
 
-  L.parseSpelling = parseSpelling; L.parseVocab = parseVocab; L.dashed = dashed; L.COMMON = COMMON; L.CURATED = CURATED; L.wordMisspellings = misspellings;
+  L.spokenTexts = spokenTexts; L.parseSpelling = parseSpelling; L.parseVocab = parseVocab; L.dashed = dashed; L.COMMON = COMMON; L.CURATED = CURATED; L.wordMisspellings = misspellings;
 })(typeof window !== 'undefined' ? window : globalThis);
